@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova Trade | General Trading</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; line-height:1.6;}
+    header {background:#0f172a; color:#fff; padding:40px 20px; text-align:center;}
+    section {padding:40px 20px; max-width:1000px; margin:auto;}
+    h2 {color:#0f172a;}
+    .services {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+    .box {border:1px solid #ddd; padding:20px; border-radius:8px;}
+    footer {background:#f1f5f9; text-align:center; padding:20px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Nova Trade</h1>
+  <p>General Trading Company</p>
+  <p>نوفا تريد – شركة تجارة عامة</p>
+</header>
+
+<section>
+  <h2>About Us | من نحن</h2>
+  <p>
+    Nova Trade is a general trading company specializing in sourcing, supplying, and distributing a wide range of products to local and international markets.
+  </p>
+  <p>
+    نوفا تريد هي شركة تجارة عامة متخصصة في توريد وتوزيع مجموعة متنوعة من المنتجات للأسواق المحلية والدولية.
+  </p>
+</section>
+
+<section>
+  <h2>Our Services | خدماتنا</h2>
+  <div class="services">
+    <div class="box">Product Trading<br/>تجارة المنتجات</div>
+    <div class="box">Import & Export<br/>الاستيراد والتصدير</div>
+    <div class="box">Wholesale Supply<br/>التوريد بالجملة</div>
+  </div>
+</section>
+
+<section>
+  <h2>Contact Us | تواصل معنا</h2>
+  <form action="mailto:NAYA77698@gmail.com" method="post" enctype="text/plain">
+    <p>
+      <label>Name | الاسم:</label><br />
+      <input type="text" name="name" required style="width:100%;padding:8px;" />
+    </p>
+    <p>
+      <label>Email | البريد الإلكتروني:</label><br />
+      <input type="email" name="email" required style="width:100%;padding:8px;" />
+    </p>
+    <p>
+      <label>Message | الرسالة:</label><br />
+      <textarea name="message" rows="5" required style="width:100%;padding:8px;"></textarea>
+    </p>
+    <button type="submit" style="padding:10px 20px;background:#0f172a;color:#fff;border:none;border-radius:6px;">Send | إرسال</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Nova Trade. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
